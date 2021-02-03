@@ -79,5 +79,4 @@ de Job story die mij het leukste lijkt is de 2de job story.
 
 ## Wireframe
 Dit vond ik nog te lastig om te bedenken hoe ik het eruit wil laten zien ik heb wel een hele grove schets gemaakt en wat in aspiratie afbeeldingen verzameld.
-/Users/boheins/Desktop/Schermafbeelding 2021-02-03 om 14.05.48.png
-/Users/boheins/Desktop/Schermafbeelding 2021-02-03 om 14.06.02.png
+![](/Users/boheins/Desktop/Schermafbeelding 2021-02-03 om 14.05.48.png)
