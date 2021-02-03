@@ -26,7 +26,7 @@ Nu uw wijzigingen zijn geverifieerd in productie, is het tijd om uw code samen t
 Hierbij hoorde de opdracht Hallo world die ik heb uitgevoerd met mijn eigen GitHub (https://github.com/BoNaomiHeins/hello-world).
 
 ## Creating your wiki
-Deze tekst heb ik doorlezen en toepast op de hele world repo.
+Deze tekst heb ik doorlezen en toepast op de hello world repo.
 
 ## Starting an Open Source Project
 Wanneer een project open source is, betekent dit dat iedereen vrij is om uw project voor elk doel te gebruiken, bestuderen, wijzigen en verspreiden. Deze machtigingen worden afgedwongen via een open source-licentie . Open source is krachtig omdat het de barrières voor acceptatie en samenwerking verlaagt, waardoor mensen projecten snel kunnen verspreiden en verbeteren. 
