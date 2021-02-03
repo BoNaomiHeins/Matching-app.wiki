@@ -10,17 +10,17 @@ Git heeft drie hoofdstatussen waarin je bestanden kunnen verblijven: modified, s
 - Committed betekent dat de gegevens veilig zijn opgeslagen in uw lokale database.
 
 ## Understanding the GitHub Flow
-- Branch aanmaken
+- Branch aanmaken.
 Veranderingen die je aanbrengt in een branch hebben geen invloed op de mainbranch
-- Commits toevoegen
+- Commits toevoegen.
 Zodra uw branch is aangemaakt, is het tijd om wijzigingen aan te brengen. Elke keer dat je een bestand toevoegt, bewerkt of verwijdert, maak je een commit en voeg je ze toe aan je branch. Commits creëren ook een transparante geschiedenis van je werk die anderen kunnen volgen om te begrijpen wat je hebt gedaan en waarom.
-- Open een Pull Request
+- Open een Pull Request.
 Pull Requests starten een discussie over je commits. Omdat ze nauw zijn geïntegreerd met de onderliggende Git-repository, kan iedereen precies zien welke wijzigingen zouden worden samengevoegd als ze uw verzoek accepteren. Door het @mention-systeem van GitHub te gebruiken in je Pull Request-bericht, kun je feedback vragen aan specifieke mensen of teams, of ze nu in de gang zijn of tien tijdzones verderop.
-- Bespreek en bekijk uw code
+- Bespreek en bekijk uw code.
 Zodra een Pull Request is geopend, kan de persoon of het team dat uw wijzigingen beoordeelt, vragen of opmerkingen hebben. Pull Requests zijn ontworpen om dit soort gesprekken aan te moedigen en vast te leggen.
-- Deploy
+- Deploy.
 Met GitHub kun je vanuit een filiaal implementeren voor laatste tests in productie voordat je samenvoegt met main.
-- Samenvoegen 
+- Samenvoegen.
 Nu uw wijzigingen zijn geverifieerd in productie, is het tijd om uw code samen te voegen in de hoofdtak. Eenmaal samengevoegd, bewaren Pull Requests een record van de historische wijzigingen in uw code.
 
 Hierbij hoorde de opdracht Hallo world die ik heb uitgevoerd met mijn eigen GitHub (https://github.com/BoNaomiHeins/hello-world).
@@ -28,7 +28,7 @@ Hierbij hoorde de opdracht Hallo world die ik heb uitgevoerd met mijn eigen GitH
 ## Creating your wiki
 Deze tekst heb ik doorlezen en toepast op de hele world repo.
 
-##Starting an Open Source Project
+## Starting an Open Source Project
 Wanneer een project open source is, betekent dit dat iedereen vrij is om uw project voor elk doel te gebruiken, bestuderen, wijzigen en verspreiden. Deze machtigingen worden afgedwongen via een open source-licentie . Open source is krachtig omdat het de barrières voor acceptatie en samenwerking verlaagt, waardoor mensen projecten snel kunnen verspreiden en verbeteren. 
 Vrije software verwijst naar dezelfde reeks projecten als open source . Soms zie je deze termen ook gecombineerd als 'gratis en open source software' (FOSS) of 'gratis, libre en open source software' (FLOSS). Free en libre verwijzen naar vrijheid, niet naar prijs .
 Er zijn veel redenen waarom een ​​persoon of organisatie een project zou willen open source maken:
@@ -47,7 +47,7 @@ Waarom is dit project nuttig?
 Hoe begin ik eraan?
 Waar kan ik meer hulp krijgen als ik die nodig heb?
 
-##The Legal Side of Open Source
+## The Legal Side of Open Source
 Dit artikel heb gebruikt tijdens het aan maken van een repo voor project tech.
 Deze repo heeft van mij de naam project tech gekregen en een description matching Application. hij staat op public. ik heb een ReadMe toegevoegd en de license MIT. En ik heb een Wiki aangemaakt.
 
