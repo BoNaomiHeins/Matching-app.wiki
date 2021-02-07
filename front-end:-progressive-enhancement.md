@@ -5,8 +5,7 @@ Progressive Enhancement verschilt van **Graceful Degradation** (GD), doordat GD 
 PE wordt als een betere methodologie beschouwd dan GD, omdat het de neiging heeft om een ​​groter aantal potentiële problemen uit de weg gaat. PE dwingt u om uw project in eerste instantie te plannen als een functioneel systeem met alleen de meest elementaire webtechnologieën. Dit betekent dat je weet dat je altijd een **sterke basis** hebt om op terug te vallen als de complexiteit in het project wordt geïntroduceerd.Dus het is vooral belangrijk dat je in het begin van het project iets functioneels neerzet en daarna pas de toeters en bellen toevoegen. Het is dan ook de bedoeling dat je vanaf het begin vaak de **tussentijdse versies** vrijgeeft, zodat er misschien wel iemand is die een fout ziet of je kan helpen om iets beter te doen.
 
 ## lagen
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fmedium.com%2F%40muriloengqui%2F6-html-css-interview-q-as-with-text-and-video-explanation-810b5443510a&psig=AOvVaw1_9q0AWJZpEdcOd7QPjJty&ust=1612789104611000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOi2s9_p1-4CFQAAAAAdAAAAABAD
-
+![taart in 3 lagen](https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323&width=1024)
 Je kan het beste je project opdelen in lagen. Bij progressive enhancement wordt van een website eerst een basisversie ontwikkeld die volledig werkt voor bezoekers met verouderde browsers, functiebeperkingen, die surfen terwijl ze bepaalde technieken zoals JavaScript hebben uitgeschakeld, afwijkende apparaten en schermresoluties of met een trage verbinding. Extra functionaliteit die de gebruikservaring en de werking van de gebruikersinterface verrijkt wordt toegevoegd als laag bovenop de basisversie.
 laag 1: semantische HTML
 laag 2: CSS
