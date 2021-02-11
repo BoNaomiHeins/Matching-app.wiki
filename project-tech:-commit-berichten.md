@@ -18,7 +18,7 @@ let op de volgende dingen:
 7. Gebruik het lichaam om uit te leggen wat en waarom vs. hoe
 
 ## structuur van commit message
-<type>[optional scope]: <description>
+type [optional scope]: description
 
 [optional body]
 
@@ -60,4 +60,5 @@ Refs #133
 
 
 [Bron: How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+
 [Bron: Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
