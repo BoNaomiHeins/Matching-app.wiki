@@ -6,41 +6,49 @@ ejs is blijkbaar de **beste optie als je nieuw bent** met templating-engines, om
 Het schijnt dus de beste optie te zijn voor beginners, maar om dat je de <%, <%= of <%- is er meer ruimte om fouten te maken.
 
 Voorbeeld code:
+```
+<h1> Example variable name: <%= exampleVar %> </h1>
+//"exampleVar" gets outputted as the value "JavaScript"
 
-<% if (user) { %>
-    <h2><%= user.name %></h2>
+<% if( exampleVar === "JavaScript") { %>
+     <p> Good Choice </p> 
 <% } %>
+```
 
 ## Pug
 Daar in tegen vinden de meeste mensen dat je met pug de code er een stuk **schoner en overzichtelijker uitziet**. Het is een open source-tool. Pug heeft ** 18,5K GitHub-sterren en 1,9K- forks** op GitHub.
 
 Stel ik zou deze code willen maken:
-
+```
 <li>item</li>
 <li>item</li>
 <li>item</li>
-
+```
 Moet inde volgende pug code schrijven:
-
+```
 - for (var x = 0; x < 3; x++)
   li item
-
+```
 ## Handlebars
 Handlebars.js is naast pug ook veel gebruikt met 14,6K GitHub-sterren en 1,87K forks op Github. Het enige echte grote verschil is dat je met handlebars gebruik maakt van {
 
 Voorbeeld code:
 
 Handlebars:
-
+```
 <p>{{firstname}} {{lastname}}</p>
-
+```
 Input:
-
+```
 {
   firstname: "Yehuda",
   lastname: "Katz",
 }
-
+```
 Output:
-
+```
 <p>Yehuda Katz</p>
+```
+
+## Mijn code
+Met dit blok ga ik gebruik maken van EJS, puur omdat deze veel wordt aan geraden voor beginners die wel al enige ervaring hebben met HTML. 
