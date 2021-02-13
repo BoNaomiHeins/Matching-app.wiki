@@ -52,3 +52,28 @@ Output:
 
 ## Mijn code
 Met dit blok ga ik gebruik maken van EJS, puur omdat deze veel wordt aan geraden voor beginners die wel al enige ervaring hebben met HTML. 
+
+## Bronnen
+[bron: Embedded JavaScript templates](https://www.npmjs.com/package/ejs)
+
+[Bron: stackshare](https://stackshare.io/stackups/ejs-vs-pug)
+
+[Bron: freecodecamp](https://forum.freecodecamp.org/t/whats-the-best-view-engine-for-node-js-ejs-jade-or-handlebars/76192)
+
+[Bron: DEV](https://dev.to/jkimquickdev/pug-vs-ejs-5epa)
+
+[Bron: strackshare](https://stackshare.io/stackups/handlebars-vs-pug)
+
+[Bron: pug](https://pugjs.org/language/code.html)
+
+[Bron: How To Use EJS to Template Your Node Application](https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application)
+
+[Bron: ejs github](https://github.com/tj/ejs)
+
+[Bron: handlebars](https://handlebarsjs.com/guide/#installation)
+
+[Bron: handlebars](https://www.sitepoint.com/a-beginners-guide-to-handlebars/)
+
+[Bron: Extended Syntax](https://www.markdownguide.org/extended-syntax/)
+
+[Bron: Getting started with EJS](https://medium.com/@atingenkay/getting-started-with-ejs-28fe4a693e53)
