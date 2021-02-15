@@ -18,11 +18,13 @@ let op de volgende dingen:
 7. Gebruik het lichaam om uit te leggen wat en waarom vs. hoe
 
 ## structuur van commit message
-type [optional scope]: description
+```
+<type> [optional scope]: <description>
 
 [optional body]
 
 [optional footer(s)]
+```
 
 ### type
 1. **fix** : een commit van het type repareertfix een bug in je codebase 
@@ -49,6 +51,7 @@ een grotere uitleg voor complexe veranderingen die je hebt uitgevoerd
 na de body laat je 1 wit regel en dan de footer. Vaak 1 woord met een # er achter
 
 ### Voorbeeld
+```
 fix: correct minor typos in code
 
 see the issue for details
@@ -57,7 +60,7 @@ on typos fixed.
 
 Reviewed-by: Z
 Refs #133
-
+```
 
 [Bron: How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
