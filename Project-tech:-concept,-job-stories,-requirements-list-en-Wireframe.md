@@ -7,18 +7,26 @@ voor mijn concept wil ik een matching Application maken, waarbij gebruikers de b
 3. Wanneer ik een filter optie verkeerd heb ingevuld, wil ik deze makkelijk kunnen wijzigen, zodat ik verder kan met zoeken naar de juiste foundation.
 4. Wanneer ik voor het eerst de applicatie open, wil ik dat mij word uitgelegd hoe de applicatie werkt, zodat ik niet zelf het hoef uit te zoeken.
 5. Wanneer ik meerdere foundations heb gevonden, wil ik ze met elkaar kunnen vergelijken, zodat ik uiteindelijk de beste kan kiezen.
+6. Wanneer ik een foundation zoek, wil ik dat ik mijn huidtype de kleur en budget op kunnen geven, zodat de foundation resultaten perfect voor mij zijn.
 
-de Job story die mij het leukste lijkt is de 2de job story.
+de Job story die mij het leukste lijkt is de 6de job story.
 
 ## Requirements list:
-- Je moet foundations als favorieten kunnen opslaan
-- gebruikers moeten hun favorieten kunnen terug vinden
-- gebruikers moeten hun favorieten ook kunnen verwijderen
-- gebruikers moeten verschillende favorieten lijsten kunnen maken
-- gebruikers moeten hun favorieten kunnen delen
-- gebruikers moeten hun favorieten kunnen vergelijken met elkaar
-- gebruikers moeten hun favorieten kunnen filteren en sorteren.
+- Je moet een home pagina hebben waar duidelijk wordt hoe je de foundationMath start.
+- Je moet als gebruiker kunnen zien hoeveel stappen er zijn.
+- Je moet als gebruiker per vraag je voorkeur kunnen opgeven.
+- De resultaten moeten op basis zijn van de antwoorden zijn vast gesteld.
+- De gebruiker moet een optie hebben om meer resultaten of bekijk ook deze als de resultaten niet is wat de gebruiker wilt.
+- De gebruiker moet de foundationMath opnieuw kunnen doorlopen als hij zij dat wilt.
 
 ## Wireframe
 Dit vond ik nog te lastig om te bedenken hoe ik het eruit wil laten zien ik heb wel een hele grove schets gemaakt en wat in aspiratie afbeeldingen verzameld.
 https://docs.google.com/document/d/1GuxFlbjZAFyq0l9aZPLDtI1xbn0EkaJgFYIY5EW9C8w/edit?usp=sharing 
+
+Hierdoor heb ik de uiteindelijke wireframes kunnen maken:
+
+<a href="https://ibb.co/C9ZdtWn"><img src="https://i.ibb.co/DMyXbL7/Naamloos-1.jpg" alt="home pagina en pagina 1 van de vragen" border="0"></a>
+
+<a href="https://ibb.co/dL9Hz9x"><img src="https://i.ibb.co/txf1WfF/Naamloos-2.jpg" alt="pagina 2 en 3 van de vragen" border="0"></a>
+
+<a href="https://ibb.co/qkJzbhV"><img src="https://i.ibb.co/xJFyVwd/Naamloos-3.jpg" alt="resultaten pagina" border="0"></a>
