@@ -10,5 +10,4 @@
 # Frontend
 * [Progressive Enhancement](https://github.com/BoNaomiHeins/Matching-app/wiki/front-end:-progressive-enhancement)
 * [Codeplan](https://github.com/BoNaomiHeins/Matching-app/wiki/Front-end:-Codeplan)
-## Theorie
 * [Chapter 4, 13 & 14](https://github.com/BoNaomiHeins/Matching-app/wiki/Front-end:-Chapter-4,-13-&-14)
