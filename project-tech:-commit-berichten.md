@@ -29,14 +29,14 @@ let op de volgende dingen:
 ### type
 1. **fix** : een commit van het type repareertfix een bug in je codebase 
 2. **feat** : een commit van het type feat introduceert een nieuwe functie in de codebase
-3. **build**
-4. **chore**
-5. **ci**
-6. **docs**
-7. **style**
-8. **refactor**
-9. **perf**
-10. **test**
+3. **build** : Wijzigingen die van invloed zijn op het buildsysteem of externe afhankelijkheden (voorbeeldscopes: gulp, broccoli, npm)
+4. **chore** : regelmatig codeonderhoud.
+5. **ci** : Wijzigingen in onze CI-configuratiebestanden en -scripts
+6. **docs** : Alles met betrekking tot documentatie
+7. **style** : functie en updates met betrekking tot styling
+8. **refactor** : herstructureren van een specifiek gedeelte van de codebase
+9. **perf** : Een codewijziging die de prestaties verbetert
+10. **test** : alles met betrekking tot testen
 
 ### optional scope
 Extra informatie, gebruik zelfstandige naamwoorden en zet ze tussen []
@@ -65,3 +65,5 @@ Refs #133
 [Bron: How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
 [Bron: Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+
+[Bron: How to Write Good Commit Messages: A Practical Git Guide](https://www.freecodecamp.org/news/writing-good-commit-messages-a-practical-guide/)
