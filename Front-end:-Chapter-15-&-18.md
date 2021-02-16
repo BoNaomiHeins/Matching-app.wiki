@@ -102,3 +102,8 @@ Browsers beschermen ons door scripts niet toe te staan ​​HTTP-verzoeken te d
 ## Appreciating HTTP
 Er zijn verschillende manieren om de communicatie tussen browser (client side) en server te modelleren.
 1. remote procedure calls
+2. PUT request
+
+## Security and HTTPS
+Het veilige HTTP-protocol, dat wordt gebruikt voor URL's die beginnen met **https: //** , omhult HTTP-verkeer op een manier die het moeilijker maakt om te lezen en ermee te knoeien.
+
