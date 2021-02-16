@@ -59,3 +59,46 @@ Een vergelijkbare set functies, setIntervalen clearInterval, wordt gebruikt om t
 
 ## DeBoungen
 Als u iets onbelangrijks moet doen in zo'n handler, kunt u setTimeoutervoor zorgen dat u het niet te vaak doet. Dit wordt meestal het **debouncing** van de events genoemd. 
+
+# Chapter 18: HTTP and Forms
+## The protocol
+Als je een url in de adresbalk typed, zoekt de browser eerst het **adres op van de server** die is gekoppeld aan eloquentjavascript.net en probeert er een **TCP-verbinding** mee te openen op **poort 80** (de standaardpoort voor HTTP-verkeer).
+
+De informatie die door de klant wordt verzonden, wordt het **request** genoemd.
+```
+GET /18_http.html HTTP/1.1
+```
+* Het eerste woord is de methode van het verzoek is **GET** en betekent dat de opgegeven bron wilt krijgen. (Je hebt ook DELETE, PUT en POST)
+* Het gedeelte achter de naam van de methode is het **pad** van de bron waarop de aanvraag betrekking heeft.
+* Na het bronpad word vermeldt welke **versie** van het HTTP-protocol het gebruikt.
+
+Het **response** van de server begint ook met een versie, gevolgd door de status van het antwoord.
+```
+HTTP/1.1 200 OK
+```
+Als de status code begint met:
+* 2, dan is de request gelukt.
+* 4, dan is er iets fout gegaan met de request. (bvb 404)
+* 5, dan is er een error bij de server.
+
+## Browsers en HTTP
+Een redelijk gecompliceerde website kan gemakkelijk **10 tot 200 bronnen** bevatten. Om die snel te kunnen ophalen, zullen browsers **meerdere GET verzoeken** tegelijk doen, in plaats van één voor één op de antwoorden te wachten.
+
+Als je een form op de website submitted, maakt de browser een request bij deze URL. bvb:
+```
+GET /example/message.html?name=Jean&message=Yes%3F HTTP / 1.1
+```
+* De **?** staat aan einde van de bronpad
+* Daarna volgen **names en values** van het formulier
+* De **&** staat tussen de verschillende inputs in
+* **%3F** staat voor een ?, het is een ongeschreven regel dat elk formaat zijn eigen manier nodig heeft om aan karakters te ontsnappen (**URL encoding**)
+
+## Fetch
+De **interface waarmee JavaScript-browser HTTP-verzoeken** kan doen, wordt genoemd fetch. De kopteksten zijn verpakt in een Map-achtig object dat de keys (de koptekstnamen), zodat het als niet hoofdlettergevoelig behandelt wordt.
+
+## HTTP-sandboxing
+Browsers beschermen ons door scripts niet toe te staan ​​HTTP-verzoeken te doen aan andere domeinen.
+
+## Appreciating HTTP
+Er zijn verschillende manieren om de communicatie tussen browser (client side) en server te modelleren.
+1. remote procedure calls
