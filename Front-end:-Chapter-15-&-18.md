@@ -94,7 +94,7 @@ GET /example/message.html?name=Jean&message=Yes%3F HTTP / 1.1
 * **%3F** staat voor een ?, het is een ongeschreven regel dat elk formaat zijn eigen manier nodig heeft om aan karakters te ontsnappen (**URL encoding**)
 
 ## Fetch
-De **interface waarmee JavaScript-browser HTTP-verzoeken** kan doen, wordt genoemd fetch. De kopteksten zijn verpakt in een Map-achtig object dat de keys (de koptekstnamen), zodat het als niet hoofdlettergevoelig behandelt wordt. A singrone data kunnen uitvoeren = data ophalen van ergens anders. fetch is op promises gebouwd, in de code hoef je niet te wachten op de respone. De code die je alvast maakt om de respone af te handelen is dus de promise. 
+De **interface waarmee JavaScript-browser HTTP-verzoeken** kan doen, wordt genoemd fetch. De kopteksten zijn verpakt in een Map-achtig object dat de keys (de koptekstnamen), zodat het als niet hoofdlettergevoelig behandelt wordt. Asynchrone data kunnen uitvoeren = data ophalen van ergens anders. fetch is op promises gebouwd, in de code hoef je niet te wachten op de respone. De code die je alvast maakt om de respone af te handelen is dus de promise. 
 ```
 fetch("example/data.txt")
   .then(resp => resp.text())
