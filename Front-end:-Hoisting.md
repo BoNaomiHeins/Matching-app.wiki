@@ -58,3 +58,10 @@ Net als variabelen worden **functies ook gehoist** in JavaScript. Dus zelfs als 
 ```
 
 **Alle variabelen krijgen de waarde undefined toegewezen wanneer ze voor het eerst worden gedeclareerd**. En omdat Sayhello is aangemaakt met een var, heeft sayhello dat ook. tenzij er voor dat sayhello aangeroepen werd een waarde wordt mee gegeven. Dus dan zou de code op regel 7 onder regel 11 moeten komen te staan. 
+
+## Bronnen
+Gigarthan. (2018, 1 6). JavaScript — Understanding Hoisting. Opgehaald van frontend weekly: https://medium.com/front-end-weekly/javascript-understanding-hoisting-585e2191b4bf
+
+Sachdev, R. (2018, 6 22). Hoisting in Javascript. Opgehaald van Fronetnd weekly: https://medium.com/front-end-weekly/hoisting-in-javascript-e049dc9bf086
+
+Simpson, K. (sd). hoisting. Opgehaald van frontend masters: https://frontendmasters.com/courses/javascript-foundations/hoisting/
