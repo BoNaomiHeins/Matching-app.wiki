@@ -1,9 +1,9 @@
 # Context in JavaScript
 context en reikwijdte niet hetzelfde zijn. Elke functie-aanroep heeft zowel een bereik als een context die eraan is gekoppeld. 
 
-In wezen is scope (bereik) gebaseerd op functies, **terwijl context object gebaseerd is**. 
+In wezen is scope (bereik) gebaseerd op functies, **terwijl context op het object gebaseerd is**. 
 
-Met andere woorden, bereik heeft betrekking op de variabele toegang van een functie wanneer deze wordt aangeroepen en is uniek voor elke aanroep. **Context is altijd de waarde van het 'this' sleutelwoord dat een verwijzing is naar het object dat de momenteel uitgevoerde code "bezit".**
+Met andere woorden, bereik heeft betrekking op de toegang van de variabele van een functie wanneer deze wordt aangeroepen en is uniek voor elke aanroep. **Context is altijd de waarde van het 'this' sleutelwoord dat een verwijzing is naar het object dat de momenteel uitgevoerde code "bezit".**
 
 Context is gerelateerd aan objecten. Het verwijst naar het object waartoe een functie behoort. Wanneer u het JavaScript-sleutelwoord “this” gebruikt, verwijst het naar het object waartoe de functie behoort.
 
