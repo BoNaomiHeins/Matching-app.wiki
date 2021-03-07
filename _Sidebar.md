@@ -14,6 +14,7 @@
 * [Scope](https://github.com/BoNaomiHeins/Matching-app/wiki/Front-end:-Scope)
 * [Context](https://github.com/BoNaomiHeins/Matching-app/wiki/Front-end:-Context)
 * [Hoisting](https://github.com/BoNaomiHeins/Matching-app/wiki/Front-end:-Hoisting)
+* [Closures](https://github.com/BoNaomiHeins/Matching-app/wiki/Front-end:-Closures)
 * [Chapter 4, 13 & 14](https://github.com/BoNaomiHeins/Matching-app/wiki/Front-end:-Chapter-4,-13-&-14)
 * [Chapter 15 & 18](https://github.com/BoNaomiHeins/Matching-app/wiki/Front-end:-Chapter-15-&-18)
 * [Chapter 5](https://github.com/BoNaomiHeins/Matching-app/wiki/Chapter-5:-Higher-Order-functions)
