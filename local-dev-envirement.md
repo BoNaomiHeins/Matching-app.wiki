@@ -2,6 +2,14 @@
 ## Text Editors Themes
 Met behulp van de [bron](https://code.visualstudio.com/docs/getstarted/themes) heb ik geleerd hoe ik verschillende color themes kan installeren. Dit heb ik dan ook uitgeprobeerd met meerdere color themes, waaronder [SynthWave '84](https://marketplace.visualstudio.com/items?itemName=RobbOwen.synthwave-vscode). Hier voor heb ik wat instelling moeten veranderen om de glow te kunnen activeren. Ik vond het een heel gaaf gezicht, maar heb de color theme al snel weer terug veranderd naar Dark+ (default dark). Want met deze color theme kan ik toch het beste werken.
 
+Dark+ (default dark):
+
+<a href="https://ibb.co/pydkQpD"><img src="https://i.ibb.co/Hdq9CQv/Schermafbeelding-2021-03-09-om-11-39-56.png" alt="Schermafbeelding-2021-03-09-om-11-39-56" border="0"></a>
+
+SynthWave '84:
+
+<a href="https://ibb.co/mcfmpGV"><img src="https://i.ibb.co/4Vhck7n/Schermafbeelding-2021-03-09-om-11-44-07.png" alt="Schermafbeelding-2021-03-09-om-11-44-07" border="0"></a>
+
 De file icon theme heb ik op Seti gezet, zodat ik de icoontjes zie die de verschillende files onderscheiden.
 
 ## Text Editor Settings
