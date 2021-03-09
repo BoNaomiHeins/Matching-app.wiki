@@ -50,7 +50,7 @@ een grotere uitleg voor complexe veranderingen die je hebt uitgevoerd
 ### optional footer
 na de body laat je 1 wit regel en dan de footer. Vaak 1 woord met een # er achter
 
-### Voorbeeld
+### Opzet voorbeeld van commit
 ```
 fix: correct minor typos in code
 
@@ -61,6 +61,12 @@ on typos fixed.
 Reviewed-by: Z
 Refs #133
 ```
+## Voorbeeld 
+Deze commits komen uit de repo [better roam research](https://github.com/joshbuchea/better-roam-research/commits/master) van oshbuchea. Dit is hoe ik zou willen dat mijn commits er uit gaan zien.
+
+<a href="https://ibb.co/ggG7kyG"><img src="https://i.ibb.co/XJ94cX9/Schermafbeelding-2021-03-09-om-11-52-37.png" alt="Schermafbeelding-2021-03-09-om-11-52-37" border="0"></a>
+
+### Bronnen:
 
 [Bron: How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 
