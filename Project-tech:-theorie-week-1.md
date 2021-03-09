@@ -9,6 +9,8 @@ Git heeft drie hoofdstatussen waarin je bestanden kunnen verblijven: modified, s
 - Staged betekent dat je een gewijzigd bestand in zijn huidige versie hebt gemarkeerd om naar je volgende commit-snapshot te gaan.
 - Committed betekent dat de gegevens veilig zijn opgeslagen in uw lokale database.
 
+[Bron](https://git-scm.com/book/en/v2)
+
 ## Understanding the GitHub Flow
 - Branch aanmaken.
 Veranderingen die je aanbrengt in een branch hebben geen invloed op de mainbranch
@@ -23,10 +25,15 @@ Met GitHub kun je vanuit een filiaal implementeren voor laatste tests in product
 - Samenvoegen.
 Nu uw wijzigingen zijn geverifieerd in productie, is het tijd om uw code samen te voegen in de hoofdtak. Eenmaal samengevoegd, bewaren Pull Requests een record van de historische wijzigingen in uw code.
 
-Hierbij hoorde de opdracht Hallo world die ik heb uitgevoerd met mijn eigen GitHub (https://github.com/BoNaomiHeins/hello-world).
+[Bron](https://guides.github.com/introduction/flow/)
+
+Hierbij hoorde de opdracht Hallo world die ik heb uitgevoerd met mijn eigen GitHub 
+[Hello world](https://github.com/BoNaomiHeins/hello-world).
 
 ## Creating your wiki
-Deze tekst heb ik doorlezen en toepast op de hello world repo.
+Deze tekst heb ik doorlezen en toepast op de hello world repo en de wiki voor deze repo.
+
+[Bron](https://guides.github.com/features/wikis/#creating-your-wiki)
 
 ## Starting an Open Source Project
 Wanneer een project open source is, betekent dit dat iedereen vrij is om uw project voor elk doel te gebruiken, bestuderen, wijzigen en verspreiden. Deze machtigingen worden afgedwongen via een open source-licentie . Open source is krachtig omdat het de barrières voor acceptatie en samenwerking verlaagt, waardoor mensen projecten snel kunnen verspreiden en verbeteren. 
@@ -47,12 +54,16 @@ Waarom is dit project nuttig?
 Hoe begin ik eraan?
 Waar kan ik meer hulp krijgen als ik die nodig heb?
 
+[Bron](https://opensource.guide/starting-a-project/)
+
 ## The Legal Side of Open Source
 Dit artikel heb gebruikt tijdens het aan maken van een repo voor project tech.
 Deze repo heeft van mij de naam project tech gekregen en een description matching Application. hij staat op public. ik heb een ReadMe toegevoegd en de license MIT. En ik heb een Wiki aangemaakt.
 
-# Terminal
-Ik heb geprobeerd om mijn terminal te customizen door verschillende theme (peppermind en flat) te downloaden en installeren. Uiteindelijk heb ik gekozen voor peppermind. Toch vond ik het nog niet helemaal leuk genoeg, dus heb ik het lettertype aangepast en de cursor een andere kleur gegeven. Toen besloot ik om de pompt aan te passen. Hiervoor heb ik een .bash_profile, .zprofile en .bashrc file aangemaakt en bewerkt in de code editor atom. Met behulp van de video's https://www.youtube.com/watch?v=LXgXV7YmSiU en https://www.youtube.com/watch?v=vDOVEDl2z84&t=0s en het artikel https://react.design/terminal heb ik geprobeerd om de prompt aan te passen, dit lukte met de kleuren die ik aanbracht wel maar niet met \u om de username weer te geven. Dus hield ik het bij alleen een kleur geven, maar als ik de terminal heropende waren mijn aanpassingen weer verdwenen... ik kreeg van Sam Slootemaker te horen dat ik waarschijnlijk nog geen rechten heb om het bestand aan te passen en ik gebruik kon maken van sudo. Alleen durfde ik dat nog niet, dus ga ik dit later nog eens uitzoeken.
+[Bron](https://opensource.guide/legal/)
 
-Bij deze opdracht heb ik eerst gekeken naar het filmpje 'Command Line Basics video'. Het artikel 'A Designer’s Guide to the Terminal' heb ik vooral tijdens de opdracht gebruikt. De opdracht zelf ging me goed af tot dat ik bij 9/14 kwam, toen had ik blijkbaar een type fout gemaakt en hierdoor lukte het mij lang niet om verder te komen. Maar uiteindelijk is het gelukt en heb ik de code: Qm9Ob2FtaUhlaW5zCg== terug gekregen. de onderdelen die ik het lastigste vond waren , echo, cat en >>.
+# Terminal
+Ik heb geprobeerd om mijn terminal te customizen door verschillende theme (peppermind en flat) te downloaden en installeren. Uiteindelijk heb ik gekozen voor peppermind. Toch vond ik het nog niet helemaal leuk genoeg, dus heb ik het lettertype aangepast en de cursor een andere kleur gegeven. Toen besloot ik om de pompt aan te passen. Hiervoor heb ik een .bash_profile, .zprofile en .bashrc file aangemaakt en bewerkt in de code editor atom. Met behulp van de video's [Customizing Your Terminal: Adding Color and Information to Your Prompt](https://www.youtube.com/watch?v=LXgXV7YmSiU) en [Customizing Your Terminal: .bash_profile and .bashrc files](https://www.youtube.com/watch?v=vDOVEDl2z84&t=0s) en het artikel [A Designer’s Guide to the Terminal](https://react.design/terminal) heb ik geprobeerd om de prompt aan te passen, dit lukte met de kleuren die ik aanbracht wel maar niet met \u om de username weer te geven. Dus hield ik het bij alleen een kleur geven, maar als ik de terminal heropende waren mijn aanpassingen weer verdwenen... ik kreeg van Sam Slootemaker te horen dat ik waarschijnlijk nog geen rechten heb om het bestand aan te passen en ik gebruik kon maken van sudo. Alleen durfde ik dat nog niet, dus ga ik dit later nog eens uitzoeken.
+
+Bij deze **opdracht** heb ik eerst gekeken naar het filmpje 'Command Line Basics video'. Het artikel 'A Designer’s Guide to the Terminal' heb ik vooral tijdens de opdracht gebruikt. De opdracht zelf ging me goed af tot dat ik bij 9/14 kwam, toen had ik blijkbaar een type fout gemaakt en hierdoor lukte het mij lang niet om verder te komen. Maar uiteindelijk is het gelukt en heb ik de **code: Qm9Ob2FtaUhlaW5zCg==** terug gekregen. de onderdelen die ik het lastigste vond waren , echo, cat en >>.
 
