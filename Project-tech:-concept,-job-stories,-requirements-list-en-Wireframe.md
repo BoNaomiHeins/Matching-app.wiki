@@ -1,6 +1,8 @@
 # Mijn Concept
 voor mijn concept wil ik een matching Application maken, waarbij gebruikers de beste foundation (make-up) voor hun huid kunnen vinden. Ik wil me dan ook richten op de doelgroep: meiden/ jongens tussen de 15 & 30 jaar die make-up (willen) gebruiken, maar moeite hebben met de juiste foundation vinden. 
 
+![afbeedling foundations: van cosmopolitan](https://hips.hearstapps.com/cosmouk.cdnds.net/16/48/1480500119-foundation-1480468425.jpg)
+
 ## De job stories die ik hiervoor had bedacht:
 1. Wanneer ik op zoek ben naar een foundation met de applicatie, wil ik kunnen filteren op de kenmerken van mijn huis, zodat ik een foundation vind die aan mijn eisen voldoet en het beste bij mijn huid past.
 2. wanneer ik de juiste foundation heb gevonden, wil ik deze kunnen bewaren, zodat ik hem later kan terug vinden en kopen.
