@@ -2,6 +2,7 @@
 voor mijn concept wil ik een matching Application maken, waarbij gebruikers de beste foundation (make-up) voor hun huid kunnen vinden. Ik wil me dan ook richten op de doelgroep: meiden/ jongens tussen de 15 & 30 jaar die make-up (willen) gebruiken, maar moeite hebben met de juiste foundation vinden. 
 
 ![afbeedling foundations: van cosmopolitan](https://hips.hearstapps.com/cosmouk.cdnds.net/16/48/1480500119-foundation-1480468425.jpg)
+[afbeelding bron](https://www.cosmopolitan.com/uk/beauty-hair/makeup/news/a48587/foundation-matching-website/)
 
 ## De job stories die ik hiervoor had bedacht:
 1. Wanneer ik op zoek ben naar een foundation met de applicatie, wil ik kunnen filteren op de kenmerken van mijn huis, zodat ik een foundation vind die aan mijn eisen voldoet en het beste bij mijn huid past.
@@ -23,7 +24,7 @@ de Job story die mij het leukste lijkt is de 6de job story.
 
 ## Wireframe
 Dit vond ik nog te lastig om te bedenken hoe ik het eruit wil laten zien ik heb wel een hele grove schets gemaakt en wat in aspiratie afbeeldingen verzameld.
-https://docs.google.com/document/d/1GuxFlbjZAFyq0l9aZPLDtI1xbn0EkaJgFYIY5EW9C8w/edit?usp=sharing 
+[Google docs bestand](https://docs.google.com/document/d/1GuxFlbjZAFyq0l9aZPLDtI1xbn0EkaJgFYIY5EW9C8w/edit?usp=sharing)
 
 Hierdoor heb ik de uiteindelijke wireframes kunnen maken:
 
