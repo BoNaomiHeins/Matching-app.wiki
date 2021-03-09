@@ -42,3 +42,8 @@ een repo kopiëren
 git branch
 ```
 Git branches zijn in feite een verwijzing naar een momentopname van uw wijzigingen.
+
+
+[Bron: Basic Git commands](https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html)
+[Bron: Reference](https://git-scm.com/docs)
+[Bron: Top 20 Git Commands With Examples](https://dzone.com/articles/top-20-git-commands-with-examples)
