@@ -1,5 +1,7 @@
 # Mijn Concept
-voor mijn concept wil ik een matching Application maken, waarbij gebruikers de beste foundation (make-up) voor hun huid kunnen vinden. Ik wil me dan ook richten op de doelgroep: meiden/ jongens tussen de 15 & 30 jaar die make-up (willen) gebruiken, maar moeite hebben met de juiste foundation vinden. 
+voor mijn concept wil ik een matching Application maken, waarbij gebruikers de beste foundation (make-up) voor hun huid kunnen vinden. Ik wil me dan ook richten op de doelgroep: meiden/ jongens tussen de 15 & 30 jaar die make-up (willen) gebruiken en moeite hebben met de juiste foundation vinden.
+
+Ik heb gekozen voor dit concept, omdat ik zelf ook een applicatie kan gebruiken die mij help aan de juiste foundation. En niet alleen ik, ook alle andere mensen die make-up gebruiken. Dit komt omdat iedereen een andere huistype heeft en andere ondertoon (kleur) heeft. Ook helpt het niet mee dat onze huid in de winter lichter kan zijn en in de zomer juist weer donkerder. Hierdoor is de juiste kleur vinden vaak lastig. Dan zijn er ook nog veel verschillende foundations, met verschillende formula (stick, Cream, tinten, balm, enz.). Ik kan zo nog wel door gaan met verschillende redenen waarom mijn concept nuttig is. Nadat ik mijn concept had gepresenteerd in 1 van de eerste lessen, was er een klasgenoot die meteen enthousiast was en zei "zo'n app kan ik ook wel gebruiken".
 
 ![afbeedling foundations: van cosmopolitan](https://hips.hearstapps.com/cosmouk.cdnds.net/16/48/1480500119-foundation-1480468425.jpg)
 [afbeelding bron](https://www.cosmopolitan.com/uk/beauty-hair/makeup/news/a48587/foundation-matching-website/)
