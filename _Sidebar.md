@@ -3,7 +3,7 @@
 * [Concept / Job stories / Requirement list / Wireframes](https://github.com/BoNaomiHeins/Matching-app/wiki/Project-tech:-concept,-job-stories,-requirements-list-en-Wireframe)
 * [git strategy](https://github.com/BoNaomiHeins/Matching-app/wiki/project-tech:-git-strategy)
 * [favorieten git commands](https://github.com/BoNaomiHeins/Matching-app/wiki/Project-tech:-favorieten-git-commands)
-* [Development tooling](https://github.com/BoNaomiHeins/Matching-app/wiki/local-dev-envirement)
+* [local dev envirement](https://github.com/BoNaomiHeins/Matching-app/wiki/local-dev-envirement)
 
 # Backend 
 * [Templating engines](https://github.com/BoNaomiHeins/Matching-app/wiki/Backend:-templating-engines)
