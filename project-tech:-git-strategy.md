@@ -1,4 +1,4 @@
-# commit-berichten
+# git strategy
 Het is belangrijk dat je in de commit-berichten beknopt en consistent neerzet wat je hebt aangepast, toegevoegd of verwijderd. Omdat Git-commit-bericht de beste manier is om context over een verandering te communiceren naar mede-ontwikkelaars. Een diff zal je vertellen wat er is veranderd, maar alleen het commit-bericht kan je correct vertellen waarom.
 
 Het succes van een project op de lange termijn berust (onder andere) op de onderhoudbaarheid ervan, en een onderhouder heeft weinig tools die krachtiger zijn dan het logboek van zijn project.
