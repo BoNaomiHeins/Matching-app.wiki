@@ -36,3 +36,7 @@ Hierdoor heb ik de uiteindelijke wireframes kunnen maken:
 <a href="https://ibb.co/dL9Hz9x"><img src="https://i.ibb.co/txf1WfF/Naamloos-2.jpg" alt="pagina 2 en 3 van de vragen" border="0"></a>
 
 <a href="https://ibb.co/qkJzbhV"><img src="https://i.ibb.co/xJFyVwd/Naamloos-3.jpg" alt="resultaten pagina" border="0"></a>
+
+Verschillende states (loading, error & blank):
+
+<a href="https://ibb.co/JF0ZrYq"><img src="https://i.ibb.co/NnQRW0r/Scannen-11-mrt-2021-1.jpg" alt="Scannen-11-mrt-2021-1" border="0"></a>
