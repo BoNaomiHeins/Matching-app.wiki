@@ -10,7 +10,7 @@ Variabelen die binnen een JavaScript-functie zijn aangemaakt, worden LOKAAL voor
 
 Omdat lokale variabelen alleen binnen hun functies worden herkend, kunnen variabelen met dezelfde naam in verschillende functies worden gebruikt. Lokale variabelen worden gemaakt wanneer een functie start en worden verwijderd wanneer de functie is voltooid.
 
-```
+```js
 function myFunction() {
   var carName = "Volvo";
 ```
